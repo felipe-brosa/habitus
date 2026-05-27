@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Figma__get_design_context",
+      "Bash(npx tsc *)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\felip_uwhubaj\\\\Documents\\\\GitHub\\\\habitus\" -Recurse -File | Select-Object FullName, @{Name='SizeKB';Expression={[math]::Round\\($_.Length/1KB, 2\\)}} | Sort-Object SizeKB -Descending | Format-Table -AutoSize)",
+      "Bash(dir *.json)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\felip_uwhubaj\\\\Documents\\\\GitHub\\\\habitus\" -Recurse -File | Where-Object { $_.FullName -notmatch \"node_modules\" } | Select-Object FullName, @{Name='SizeKB';Expression={[math]::Round\\($_.Length/1KB, 2\\)}} | Sort-Object SizeKB -Descending | Format-Table -AutoSize)",
+      "Bash(dir *.html 2>nul)",
+      "Bash(npm list *)",
+      "Bash(ls -la /c/Users/felip_uwhubaj/.claude/plans/ 2>/dev/null | tail -5)",
+      "Read(//c/Users/felip_uwhubaj/.claude/plans//**)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\felip_uwhubaj\\\\Documents\\\\GitHub\\\\habitus\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Read(//mnt/c/Users/felip_uwhubaj/Documents/GitHub/**)",
+      "Bash(npm run *)",
+      "PowerShell(npm run build)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\felip_uwhubaj\\Documents\\GitHub\\habitus"
+    ]
+  }
+}
