@@ -1,0 +1,21 @@
+---
+import '../styles/global.css';
+import fontUrl from '../assets/plus-jakarta-sans-latin.woff2?url';
+import WhatsAppFloat from '../components/WhatsAppFloat.astro';
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Conheça a Habitus, casa de repouso em São José do Rio Preto. Enfermagem 24 horas, acompanhamento médico e atenção no dia a dia. Agende uma visita." />
+    <meta name="theme-color" content="#103f59" />
+    <meta property="og:title" content="Habitus — Cuidamos de quem faz parte da sua família" />
+    <meta property="og:description" content="Casa de repouso em São José do Rio Preto, SP. Conheça a casa e converse com nossa equipe." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./brand/logo-vertical.svg" type="image/svg+xml" />
+    <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
+    <title>Habitus — Casa de repouso em São José do Rio Preto</title>
+  </head>
+  <body><a class="skip-link" href="#conteudo">Pular para o conteúdo</a><slot /><WhatsAppFloat /><script>import '../scripts/main';</script></body>
+</html>

@@ -1,0 +1,10 @@
+---
+interface Props { video: string; poster: string; label: string; class?: string; eager?: boolean; }
+const { video, poster, label, class: className = '', eager = false } = Astro.props;
+---
+<div class:list={['video-media', className]}>
+  <video data-video autoplay muted loop playsinline preload={eager ? 'auto' : 'none'} poster={poster} aria-label={label}>
+    <source src={video} type="video/mp4" />
+  </video>
+  <button class="video-toggle" type="button" aria-label="Pausar vídeo" aria-pressed="false" data-video-toggle><span class="pause-icon" aria-hidden="true"></span></button>
+</div>

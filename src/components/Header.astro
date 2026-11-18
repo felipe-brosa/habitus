@@ -1,0 +1,20 @@
+---
+import { site } from '../data/site';
+import Logo from './Logo.astro';
+import Button from './Button.astro';
+const links = [['#sobre', 'A Habitus'], ['#cuidados', 'Cuidados'], ['#estrutura', 'Estrutura'], ['#duvidas', 'Dúvidas']];
+---
+<header class="header">
+  <div class="container header-inner">
+    <a href="#inicio" class="brand-link" aria-label="Habitus — início"><Logo /></a>
+    <nav class="desktop-nav" aria-label="Navegação principal">{links.map(([href, label]) => <a href={href}><span>{label}</span></a>)}</nav>
+    <Button href={site.whatsapp} external class="header-cta">Vamos conversar</Button>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu" type="button"><span></span><span></span></button>
+  </div>
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Navegação móvel" inert>
+    <span class="eyebrow">Conheça a Habitus</span>
+    {links.map(([href, label], index) => <a href={href}><small>0{index + 1}</small>{label}<span aria-hidden="true">↗</span></a>)}
+    <a href={site.whatsapp} target="_blank" rel="noopener noreferrer"><small>05</small>Vamos conversar<span aria-hidden="true">↗</span></a>
+    <p>Um novo capítulo.<br />O mesmo carinho de sempre.</p>
+  </nav>
+</header>

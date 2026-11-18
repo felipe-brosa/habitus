@@ -1,0 +1,7 @@
+---
+import Button from './Button.astro';
+import { site } from '../data/site';
+---
+<section class="location-section section" aria-label="Localização">
+  <div class="container"><div class="location" data-reveal><div class="location-map"><iframe src="https://www.google.com/maps?q=Habitus%2C%20S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Preto%2C%20SP&output=embed&hl=pt-BR&z=16" title="Localização da Habitus no Google Maps" width="640" height="440" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div><div class="location-copy"><h2>Fale <em class="title-emphasis">conosco</em></h2><p>Entre em contato com nossa equipe e agende uma visita para conhecer as instalações da Habitus.</p><Button href={site.whatsapp} variant="primary" external>Agendar visita</Button></div></div></div>
+</section>

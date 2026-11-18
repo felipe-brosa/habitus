@@ -1,0 +1,4 @@
+---
+import { faqs } from '../data/site';
+---
+<section class="faq section container" id="duvidas" aria-labelledby="faq-title"><div class="faq-heading" data-reveal><h2 id="faq-title">Dúvidas comuns sobre o funcionamento e <em class="title-emphasis">o cuidado</em></h2></div><div class="faq-list">{faqs.map((faq, index) => <article class:list={['faq-item', { 'is-open': index === 0 }]} data-reveal><h3><button type="button" class="faq-question" aria-expanded={index === 0 ? 'true' : 'false'} aria-controls={`answer-${index}`} id={`question-${index}`}><span class="faq-number" aria-hidden="true">{index + 1}</span><span class="faq-question-text">{faq.q}</span><span class="faq-plus" aria-hidden="true"></span></button></h3><div class="faq-answer" id={`answer-${index}`} role="region" aria-labelledby={`question-${index}`} inert={index !== 0}><div><p>{faq.a}</p></div></div></article>)}</div></section>

@@ -1,0 +1,22 @@
+---
+import Button from './Button.astro';
+import Video from './Video.astro';
+import Icon from './Icon.astro';
+import { media, site } from '../data/site';
+---
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <Video {...media.hero} eager label="Vídeo ilustrativo: cuidadora acompanhando uma pessoa idosa" class="hero-media" />
+  <div class="hero-shade"></div>
+  <div class="container hero-inner">
+    <div class="hero-heading">
+
+      <h1 id="hero-title"><span class="hero-line"><span>Casa de repouso em São José do Rio Preto</span></span></h1>
+      <div class="hero-enter"><Button href={site.whatsapp} external>Agendar visita</Button></div>
+    </div>
+    <div class="hero-summary hero-enter">
+      <p>Cuidamos de quem faz parte da sua família. Uma casa preparada para atender com responsabilidade e dignidade.</p>
+      <a href="#sobre" class="discover">Conheça a Habitus <Icon name="down" /></a>
+    </div>
+  </div>
+
+</section>

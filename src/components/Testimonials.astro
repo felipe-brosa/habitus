@@ -1,0 +1,14 @@
+---
+import { testimonials } from '../data/testimonials';
+---
+<section class="testimonials section" id="depoimentos" aria-labelledby="testimonials-title">
+ <div class="container">
+  <div class="testimonials-heading"><h2 id="testimonials-title">Histórias de quem<br />faz parte da nossa casa</h2>
+   <div class="testimonial-tabs" role="tablist" aria-label="Escolha um depoimento">{testimonials.map((item,i)=><button type="button" role="tab" id={`testimonial-tab-${i}`} aria-controls={`testimonial-panel-${i}`} aria-selected={i===0?'true':'false'} tabindex={i===0?0:-1} data-testimonial-tab={i}><img src={item.avatar} width="72" height="72" loading="lazy" alt={item.name.split(',')[0]} /></button>)}</div>
+  </div>
+  <div class="testimonial-panels">{testimonials.map((item,i)=><div class="testimonial-panel" role="tabpanel" id={`testimonial-panel-${i}`} aria-labelledby={`testimonial-tab-${i}`} tabindex="0" hidden={i!==0}>
+   <div class="testimonial-copy"><h3>{item.name}</h3><p class="testimonial-since">{item.since}</p><blockquote><p>{item.quote}</p></blockquote></div>
+   <div class="testimonial-story"><figure class="testimonial-photo"><img src={item.photoUrl} width="800" height="900" loading="lazy" alt="Imagem provisória de convivência e cuidado" /></figure><div class="testimonial-family"><img src={item.avatar} width="120" height="120" loading="lazy" alt="" /><div><h4>{item.familyName}</h4><p>{item.familyDesc}</p></div></div></div>
+  </div>)}</div>
+ </div>
+</section>

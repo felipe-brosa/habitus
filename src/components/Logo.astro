@@ -1,0 +1,7 @@
+---
+interface Props { light?: boolean; large?: boolean; }
+const { light = false, large = false } = Astro.props;
+---
+<span class:list={['brand', { 'brand--light': light, 'brand--large': large }]}>
+  <img src={light ? './brand/logo-horizontal-white.svg' : './brand/logo-horizontal.svg'} alt="Habitus" width="1056" height="276" decoding="async" />
+</span>

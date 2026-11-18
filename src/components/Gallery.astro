@@ -1,0 +1,10 @@
+---
+import Button from './Button.astro';
+import { media, site } from '../data/site';
+const cards = [
+ { title: 'Áreas sociais', tag: 'Convivência', text: 'Para visita da família.' },
+ { title: 'Ambientes climatizados', tag: 'Conforto', text: 'Conforto para descanso.' },
+ { title: 'Áreas verdes', tag: 'Áreas verdes', text: 'Contato com a natureza.' },
+];
+---
+<section class="gallery section container" aria-labelledby="gallery-title"><div class="section-heading"><div><h2 id="gallery-title" data-reveal>Estrutura preparada<br />para cuidado completo</h2></div><Button href={site.whatsapp} external variant="outline">Venha conhecer</Button></div><div class="gallery-grid">{cards.map((card, i) => <article class="gallery-card" data-reveal><a href={site.whatsapp} target="_blank" rel="noopener noreferrer" class="gallery-image" aria-label={`Agendar visita: ${card.tag}`}><img src={media.gallery[i]} alt="Fotografia ilustrativa de cuidado com pessoas idosas" width="800" height="560" loading="lazy" /><span aria-hidden="true">↗</span></a><h3>{card.title}</h3><p>{card.text}</p><a class="text-link" href={site.whatsapp} target="_blank" rel="noopener noreferrer">Conheça a casa <span aria-hidden="true">→</span></a></article>)}</div></section>

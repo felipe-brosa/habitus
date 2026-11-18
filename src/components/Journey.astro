@@ -1,0 +1,10 @@
+---
+import { site } from '../data/site';
+import Button from './Button.astro';
+const steps = [
+  { title: 'Necessidade de cuidado contínuo', text: 'Quando o idoso precisa de acompanhamento constante e atenção profissional ao longo de todo o dia.' },
+  { title: 'Limitações na rotina da família', text: 'Quando a família não consegue manter os cuidados necessários com segurança e regularidade no dia a dia.' },
+  { title: 'Busca por mais segurança', text: 'Quando há preocupação com quedas, medicação ou situações que exigem resposta rápida e acompanhamento próximo.' },
+];
+---
+<section class="journey" aria-labelledby="journey-title"><div class="container journey-inner"><div class="journey-heading"><h2 id="journey-title">A casa de repouso que você buscava para <em class="title-emphasis">seu familiar</em></h2><p>Entenda em quais situações o acompanhamento profissional contínuo se torna a escolha mais segura para o cuidado da terceira idade.</p><Button href={site.whatsapp} external variant="light">Agendar visita</Button></div><div class="journey-cards">{steps.map(step => <article class="journey-card"><h3>{step.title}</h3><p>{step.text}</p></article>)}</div></div></section>

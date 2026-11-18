@@ -1,0 +1,18 @@
+---
+import Button from './Button.astro';
+import Icon from './Icon.astro';
+import { media, highlights } from '../data/site';
+---
+<section class="about section container" id="sobre" aria-labelledby="about-title">
+
+  <div class="about-intro">
+    <h2 id="about-title" class="statement" data-reveal>Acompanhamento de saúde <em class="title-emphasis">individual e completo</em></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-copy" data-reveal><p>Serviços integrados que reduzem riscos e garantem acompanhamento diário para cada residente.</p><p>Profissionais especializados garantem uma rotina assistida com segurança, conforto e atenção contínua em cada etapa do dia.</p><Button href="#cuidados" variant="primary">Conheça nossos cuidados</Button></div>
+    <figure class="about-photo" data-reveal><img src={media.about} alt="Imagem ilustrativa de cuidado e convivência entre pessoas idosas" width="1080" height="620" loading="lazy" /></figure>
+  </div>
+  <div class="about-highlights">
+    {highlights.map(item => <article class="about-highlight" data-reveal><span class="icon-circle"><Icon name={item.icon} /></span><h3>{item.title}</h3><p>{item.text}</p></article>)}
+  </div>
+</section>

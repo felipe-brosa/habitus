@@ -1,0 +1,16 @@
+---
+interface Props { name?: string; class?: string; }
+const { name = 'arrow', class: className } = Astro.props;
+const paths: Record<string, string> = {
+  arrow: 'M5 19 19 5M5 5h14v14',
+  heart: 'M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z',
+  cross: 'M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z',
+  leaf: 'M20 3C8 2 3 7 5 14c2 7 15 6 15-11ZM4 22 16 9M10 15h7M10 15V9',
+  sun: 'M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0Z',
+  home: 'm3 10 9-7 9 7v11h-7v-7h-4v7H3Z',
+  person: 'M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 22v-3a8 8 0 0 1 16 0v3',
+  pin: 'M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
+  down: 'M12 3v18m-7-7 7 7 7-7',
+};
+---
+<svg class={className} width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={paths[name] || paths.arrow} /></svg>

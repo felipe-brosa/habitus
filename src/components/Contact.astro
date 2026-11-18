@@ -1,0 +1,6 @@
+---
+import Video from './Video.astro';
+import Button from './Button.astro';
+import { media, site } from '../data/site';
+---
+<section class="contact-section" id="contato" aria-labelledby="contact-title"><div class="contact container" data-reveal><div class="contact-card"><span class="contact-decoration" aria-hidden="true">↗</span><h2 id="contact-title">Fale com nossa equipe<br />e <em class="title-emphasis">agende uma visita</em></h2><p>Entre em contato com nossa equipe e agende uma visita para conhecer as instalações da Habitus.</p><Button href={site.whatsapp} variant="light" external>Entrar em contato</Button></div><div class="contact-visual"><Video {...media.contact} label="Vídeo ilustrativo de uma cuidadora acompanhando uma pessoa idosa ao ar livre" /></div></div></section>

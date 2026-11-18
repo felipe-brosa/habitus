@@ -1,0 +1,14 @@
+---
+import Button from './Button.astro';
+
+import { services, site } from '../data/site';
+---
+<section class="services" id="cuidados" aria-labelledby="services-title">
+  <div class="container section">
+    <div class="section-heading centered"><div><h2 id="services-title" data-reveal><em class="title-emphasis">Presença</em> profissional<br />com rotina assistida</h2></div></div>
+    <div class="care-grid">
+      {services.map(service => <article class="care-card" data-reveal><div class="care-image"><img src={service.image} width="640" height="480" loading="lazy" decoding="async" alt="" /></div><h3>{service.title}</h3></article>)}
+    </div>
+    <div class="care-cta" data-reveal><p>Conheça a Habitus. Agende uma visita.</p><Button href={site.whatsapp} external variant="primary">Agendar visita</Button></div>
+  </div>
+</section>
